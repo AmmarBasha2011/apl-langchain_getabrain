@@ -1,20 +1,20 @@
 {
-  "name": "langchain_getabrain",
-  "package": "langchain-getabrain",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_getabrain — مكتبة langchain_getabrain للغة APL للغة APL",
-  "description": "مكتبة langchain_getabrain للغة APL. كلمات عربية للغة APL تلف حزمة langchain_getabrain.",
-  "entry": "langchain_getabrain_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-getabrain"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_getabrain"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_getabrain"
+ "name": "langchain_getabrain",
+ "package": "langchain-getabrain",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_getabrain للغة APL",
+ "description": "مكتبة langchain_getabrain للغة APL. كلمات عربية للغة APL تلف حزمة langchain_getabrain.",
+ "entry": "langchain_getabrain_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-getabrain"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_getabrain"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_getabrain"
 }
